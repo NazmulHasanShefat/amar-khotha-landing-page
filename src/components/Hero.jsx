@@ -21,7 +21,7 @@ export default function Hero() {
         </p>
         <div className="flex flex-wrap gap-4">
           <a
-            href={`http://localhost:5000/api/download?fileId=${FILE_ID}`}
+            href={`https://amar-khotha-web-server.vercel.app/api/download?fileId=${FILE_ID}`}
             target="_self" // একই ট্যাবে ডাউনলোড শুরু হবে, নতুন পেজে নিয়ে যাবে না
             rel="noopener noreferrer"
             className="primary-cta px-8 py-4 rounded-xl text-white font-label-md text-[16px] flex items-center gap-2 hover:scale-105 transition-transform cursor-pointer"
