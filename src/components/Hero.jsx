@@ -6,6 +6,7 @@ export default function Hero() {
     "https://drive.google.com/file/d/1Tot1wOTeURDFNj6jTyKjfAFWDsq_qFYT/view?usp=sharing";
   const match = driveLink.match(/\/d\/([^/]+)/);
   const FILE_ID = match ? match[1] : null;
+const downloadUrl = `https://drive.google.com/uc?export=download&id=${FILE_ID}`;
 
   return (
     <section className="relative px-4 md:px-margin-desktop pt-10 max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
@@ -30,10 +31,11 @@ export default function Hero() {
             Download for Windows
           </a>
           <a
-            href="#features"
+            href={downloadUrl}
             className="px-8 py-4 rounded-xl border border-primary text-primary font-label-md text-[16px] flex items-center gap-2 hover:bg-primary/5 transition-colors cursor-pointer justify-center"
           >
-            View Features
+            <img src="https://i.ibb.co.com/CCpYt0j/Google-Drive-icon-2020-svg.webp" width={20} height={20} alt="" />
+           drive 
           </a>
         </div>
         <div className="mt-8 flex items-center gap-3">
