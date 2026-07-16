@@ -8,9 +8,9 @@ export default function Hero() {
   const FILE_ID = match ? match[1] : null;
 
   return (
-    <section className="relative px-4 md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+    <section className="relative px-4 md:px-margin-desktop pt-10 max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
       <div className="z-10">
-        <h1 className="font-display-xl text-display-xl text-on-surface mb-stack-md leading-tight">
+        <h1 className="font-display-xl text-4xl text-on-surface mb-stack-md leading-tight">
           Bangla Voice Typing <br />
           <span className="text-primary">Made Effortless</span>
         </h1>
