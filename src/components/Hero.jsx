@@ -3,7 +3,7 @@ import { FiDownload } from "react-icons/fi";
 
 export default function Hero() {
   const driveLink =
-    "https://drive.google.com/file/d/1Tot1wOTeURDFNj6jTyKjfAFWDsq_qFYT/view?usp=sharing";
+    "https://drive.google.com/file/d/1pDx3Oj7fIOpVEcNdzsfLAVpMz8Y6adsc/view?usp=sharing";
   const match = driveLink.match(/\/d\/([^/]+)/);
   const FILE_ID = match ? match[1] : null;
 const downloadUrl = `https://drive.google.com/uc?export=download&id=${FILE_ID}`;
